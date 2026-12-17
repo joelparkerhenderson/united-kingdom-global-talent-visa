@@ -12,6 +12,8 @@ Applications go to **Arts Council England** (ACE), which covers the whole UK and
 | Design industry (**new in 2026**) | Design Business Association (DBA) | ✓ | ✓ |
 | Film, television, animation, post-production, visual effects | Pact | ✓ | ✗ (Talent only) |
 
+> **Arts Council England's own guidance**, which is stricter than GOV.UK's, is summarised in **[arts-council-england](arts-council-england/index.md)**.
+
 ## Requirements for all disciplines
 
 Track record (e.g. GTE 3.1):
@@ -65,7 +67,7 @@ Meet **1 of**:
 
 ## Timelines and settlement
 
-- Endorsement decision **within 8 weeks**.
+- Endorsement decision **within 8 weeks** (official target). ⚠️ ACE says it's **currently about 16 weeks**, with reviews taking about 6 weeks (see [ACE's guidance](arts-council-england/index.md)).
 - Settlement after **3 years** (Talent) or **5 years** (Promise) (GT 11.1(b), 11.2).
 - Research absences abroad **don't** count as an exception to the 180-day limit for this field.
 

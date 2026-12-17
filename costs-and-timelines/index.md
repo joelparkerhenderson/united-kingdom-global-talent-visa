@@ -56,7 +56,7 @@ Also budget for: settlement fees later (£3,226 per person); the English test an
 | Field or pathway | Usual decision time |
 |---|---|
 | Digital technology (Tech Nation) | **5–8 weeks** |
-| Arts and culture, architecture, fashion, film/TV, design (Arts Council England and partners) | **within 8 weeks** |
+| Arts and culture, architecture, fashion, film/TV, design (Arts Council England and partners) | **within 8 weeks** (target). ⚠️ ACE currently reports **about 16 weeks**, and about 6 weeks for reviews (Dec 2026). |
 | Academia/research: fast track (job offer at an approved institution, or a fellowship) | about **1–2 weeks** |
 | Academia/research: UKRI endorsed funder | about **2 weeks** |
 | Academia/research: full peer review | about **5 weeks** |

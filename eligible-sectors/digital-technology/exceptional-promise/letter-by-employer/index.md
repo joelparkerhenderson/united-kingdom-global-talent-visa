@@ -2,7 +2,7 @@
 
 Advice on the **employer letter** for a Global Talent applicant in **digital technology** applying as **Exceptional Promise** (an emerging or potential leader). The endorsing body is **Tech Nation**.
 
-For the other route, see [Exceptional Talent](../../exceptional-talent/employer-letter/index.md). For Tech Nation's full rules, see [Tech Nation's guide](../../tech-nation/index.md).
+For the other route, see [Exceptional Talent](../../exceptional-talent/letter-by-employer/index.md). For Tech Nation's full rules, see [Tech Nation's guide](../../tech-nation/index.md).
 
 > **Not legal advice.** Rules change often. Check the sources under [References](#references) before you apply.
 

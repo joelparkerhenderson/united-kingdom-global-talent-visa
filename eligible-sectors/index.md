@@ -27,7 +27,7 @@ The Global Talent visa is open to leaders and potential leaders in **three broad
 | Fast-track options | Job offer at an approved institution, an approved fellowship, or a UKRI endorsed-funder grant | No (film and TV has award-based criteria) | No |
 | Recommendation letters | Peer review: 1 letter (Promise) or 2 letters (Talent) from eminent people | 3 letters: 2 from organisations (at least 1 UK-based) + 1 more | 3 letters from different established experts |
 | Evidence documents | Peer review: CV + letters only | Up to 10 pieces, **2 A4 sides** each, from the last 5 years | Up to 10 pieces, **3 A4 sides** each |
-| Endorsement decision | 1–2 weeks (fast track) to 5 weeks (peer review) | Within 8 weeks | 5–8 weeks |
+| Endorsement decision | 1–2 weeks (fast track) to 5 weeks (peer review) | Target 8 weeks; **currently about 16** (ACE) | 5–8 weeks |
 | Settlement | **3 years** for all | Talent **3** / Promise **5** | Talent **3** / Promise **5** |
 | Research absences abroad count toward settlement | Yes (Royal Society, British Academy, RAEng, or UKRI endorsement) | No | No |
 

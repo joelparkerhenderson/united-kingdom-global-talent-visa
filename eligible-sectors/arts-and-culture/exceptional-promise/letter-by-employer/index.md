@@ -4,7 +4,7 @@ Advice on letters from **employers and organisations you've worked with**, for a
 
 **Arts Council England (ACE)** is the endorsing body. It refers film and television applicants to **Pact**, fashion to the **British Fashion Council**, architecture to **RIBA**, and design to the **Design Business Association**.
 
-For the other route, see [Exceptional Talent](../../exceptional-talent/employer-letter/index.md). For the overall field, see [Arts and culture](../../index.md).
+For the other route, see [Exceptional Talent](../../exceptional-talent/letter-by-employer/index.md). For the overall field, see [Arts and culture](../../index.md).
 
 > **Not legal advice.** Rules change often. Check the sources under [References](#references) before you apply.
 
@@ -60,7 +60,7 @@ For **Exceptional Promise**, this letter is **explicitly required** for combined
 
 **What to include in an involvement letter:** the production, exhibition, publication or project and its date; your exact role or credit; what you personally contributed; how it relates to the review or award; and the author's name, position and contact details. Have it signed on headed paper.
 
-**Document limits:** evidence is limited to **10 documents of up to 2 A4 pages each**, from the **last 5 years**. Pact says, based on ACE's guidance, that the 10-document limit **excludes** the 3 recommendation letters. It also says that if you send more than 10 documents, only the **first 10** are assessed. It's not stated whether an involvement letter counts within the 10, so plan as if it does.
+**Document limits:** evidence is limited to **10 documents of up to 2 A4 pages each**, from the **last 5 years**. Pact says, based on ACE's guidance, that the 10-document limit **excludes** the 3 recommendation letters. It also says that if you send more than 10 documents, only the **first 10** are assessed. **ACE confirms** that for media and awards, the article (or award evidence) **and** its supporting document **count as one piece of evidence**, and the supporting document **doesn't count toward the 2-page limit**. It must be separate from your 3 letters, and come from the named individual or a senior person responsible for the group ([ACE's guidance](../../arts-council-england/index.md)).
 
 ## 3. After endorsement: employer letters for extension and settlement
 
@@ -84,7 +84,7 @@ When you **extend** (GT 5.1) or **settle** (GT 10.2), you must show you **earned
 
 ## Gaps
 
-- ACE's own applicant guide couldn't be read directly: its website refused automated access (HTTP 403) on 16 Dec 2026. The rules above come from the Immigration Rules, GOV.UK and Pact. Read ACE's guide before you apply.
+- **ACE's own guidance** is now summarised in [Arts Council England's guidance](../../arts-council-england/index.md), from the live page text supplied on 17 Dec 2026. The proof of appearances, film and TV, fashion and architecture rules come from ACE's February 2025 PDF guide. Pact, BFC, RIBA and DBA may have their own requirements.
 
 ## References
 
@@ -95,7 +95,7 @@ All sources were accessed on **16 Dec 2026**.
 | 1 | [Immigration Rules Appendix Global Talent](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-global-talent) | Home Office (GOV.UK) | 1 Dec 2020 (API) | 10 Dec 2026 (page); last content change 3 Aug 2026 (API) | 16 Dec 2026 | GTE 3.1–3.2, 3.4, 4.2, 4.4, 4A.2, 4A.4 (letters and Promise evidence); GT 5.1, 10.2, 11.2 |
 | 2 | [Work in the UK as a leader in arts and culture (Global Talent visa)](https://www.gov.uk/global-talent-arts-culture) | Home Office / UKVI (GOV.UK) | 21 Aug 2020 | 21 Oct 2024 | 16 Dec 2026 | Letter requirements for each discipline; "not named" involvement letters. Covers combined arts, architecture, fashion, film and TV, and design |
 | 3 | [Pact: Applying for Talent Visas](https://pact.co.uk/talent-visas.html) | Pact | not stated | not stated | 16 Dec 2026 | Involvement letters separate from the 3 letters; delays when contact details are missing; 10-document limit excludes letters |
-| 4 | [Arts Council England: Global Talent](https://www.artscouncil.org.uk/global-talent) | Arts Council England | not stated | not stated | 16 Dec 2026 | Not accessible (HTTP 403); listed so you can check it yourself |
+| 4 | [Arts Council England: Global Talent](https://www.artscouncil.org.uk/global-talent) | Arts Council England | not stated | not stated | 16 Dec 2026 | Live page text supplied by the user on 17 Dec 2026; see [summary](../../arts-council-england/index.md) |
 | 5 | [Global Talent: caseworker guidance](https://www.gov.uk/government/publications/global-talent-appendix-w-workers/global-talent-caseworker-guidance-accessible) | Home Office (GOV.UK) | 2 Mar 2020 | 14 Dec 2026 | 16 Dec 2026 | v20.0; ACE endorsement form; settlement periods |
 | 6 | [Send evidence for your Global Talent extension or Settlement application](https://www.gov.uk/government/publications/send-evidence-for-your-global-talent-extension-or-settlement-application/send-evidence-for-your-global-talent-extension-or-settlement-application) | Home Office (GOV.UK) | 1 Dec 2020 | 1 Dec 2020 | 16 Dec 2026 | Examples of evidence of earnings, including employer and accountant letters |
 | 7 | [A Fairer Pathway to Settlement: government response](https://www.gov.uk/government/consultations/earned-settlement/outcome/a-fairer-pathway-to-settlement-government-response-to-the-consultation) | Home Office (GOV.UK) | 2 Nov 2026 | 12 Nov 2026 | 16 Dec 2026 | Earned settlement; Global Talent in the "high talent" group |

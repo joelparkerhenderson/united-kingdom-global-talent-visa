@@ -4,7 +4,7 @@ Advice on the **3 required letters** for a Global Talent applicant in **digital 
 
 > **About the name.** The Immigration Rules and GOV.UK call these **letters of recommendation**. Tech Nation and others also call them "letters of endorsement" or "letters of support". Don't confuse them with the **endorsement letter** the endorsing body sends you when your application is approved, which you then use for the visa stage.
 
-See also: [the employer letter for this route](../employer-letter/index.md), [Tech Nation's guide](../../tech-nation/index.md), and the [Exceptional Talent version of this page](../../exceptional-talent/letter-of-endorsement/index.md).
+See also: [the employer letter for this route](../letter-by-employer/index.md), [Tech Nation's guide](../../tech-nation/index.md), and the [Exceptional Talent version of this page](../../exceptional-talent/letter-of-endorsement/index.md).
 
 > **Not legal advice.** Rules change often. Check the sources under [References](#references) before you apply.
 

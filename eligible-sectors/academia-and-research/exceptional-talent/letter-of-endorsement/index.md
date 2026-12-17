@@ -4,13 +4,13 @@ Advice on the **recommendation letters** for a Global Talent applicant in **scie
 
 > **About the name.** The Immigration Rules and GOV.UK call these **letters of recommendation**. The endorsing bodies call them the "letter of personal recommendation" and, for Talent, the "letter of objective assessment". Don't confuse them with the **endorsement letter** the endorsing body sends you when your application is approved, which you then use for the visa stage.
 
-See also: [the employer letter for this route](../employer-letter/index.md), and the [Exceptional Promise version of this page](../../exceptional-promise/letter-of-endorsement/index.md).
+See also: [the employer letter for this route](../letter-by-employer/index.md), and the [Exceptional Promise version of this page](../../exceptional-promise/letter-of-endorsement/index.md).
 
 > **Not legal advice.** Rules change often. Check the sources under [References](#references) before you apply.
 
 ## Key points
 
-- **Only the peer review route needs recommendation letters.** The 3 fast-track routes (job offer, fellowship, UKRI) use an HR statement, an award letter or grant evidence instead. See the [employer letter page](../employer-letter/index.md).
+- **Only the peer review route needs recommendation letters.** The 3 fast-track routes (job offer, fellowship, UKRI) use an HR statement, an award letter or grant evidence instead. See the [employer letter page](../letter-by-employer/index.md).
 - **This field doesn't use 3 letters.** Peer review needs **2 letters**: a **letter of personal recommendation** and a **letter of objective assessment** (GTE 8.10(b)–(c)).
 - **Letters carry a lot of weight.** Apart from the form and a 3-page CV, peer review applicants don't send any other evidence. The Royal Society lists "the strength of the supporting statements" in the letters as an assessment factor, and asks that the letter be "as detailed as possible".
 - **Authors must be credible.** The endorsing bodies decide "at their own discretion" whether an author is suitably expert, and can refuse or delay an application "if evidence is not provided that the author of the letter is a credible referee". Include the **author's CV**.
@@ -63,7 +63,7 @@ Peer review applicants don't send evidence documents. The Royal Society says you
 
 ## Checklist
 
-- [ ] You're on the **peer review** route. If you're on a fast-track route, see the [employer letter page](../employer-letter/index.md) instead
+- [ ] You're on the **peer review** route. If you're on a fast-track route, see the [employer letter page](../letter-by-employer/index.md) instead
 - [ ] Letter 1: an eminent author **living in the UK** who knows your work, covering all 6 points
 - [ ] Letter 2: a **different**, senior author at a reputable UK organisation, with the **objective assessment statement** word for word
 - [ ] Each letter is signed, dated, on headed paper, **3 A4 pages or fewer**, with a personal email, direct phone number and the author's CV

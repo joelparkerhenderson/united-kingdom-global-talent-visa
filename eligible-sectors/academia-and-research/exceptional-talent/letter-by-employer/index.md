@@ -2,7 +2,7 @@
 
 Advice on the **employer letter** for a Global Talent applicant in **science, engineering, humanities, social science or medicine** applying as **Exceptional Talent** (a leader). The endorsing bodies are the **Royal Society, British Academy, Royal Academy of Engineering (RAEng)** and **UK Research and Innovation (UKRI)**.
 
-For the other route, see [Exceptional Promise](../../exceptional-promise/employer-letter/index.md). For the overall field, see [Academia and research](../../index.md).
+For the other route, see [Exceptional Promise](../../exceptional-promise/letter-by-employer/index.md). For the overall field, see [Academia and research](../../index.md).
 
 > **Not legal advice.** Rules change often. Check the sources under [References](#references) before you apply.
 

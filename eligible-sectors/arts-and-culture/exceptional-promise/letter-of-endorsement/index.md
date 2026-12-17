@@ -4,7 +4,7 @@ Advice on the **3 required letters** for a Global Talent applicant in **arts and
 
 > **About the name.** The Immigration Rules and GOV.UK call these **letters of recommendation**. Pact also calls them "letters of endorsement", and GOV.UK uses "letters of support" in places. Don't confuse them with the **endorsement letter** the endorsing body sends you when your application is approved, which you then use for the visa stage.
 
-See also: [letters from employers and organisations for this route](../employer-letter/index.md), and the [Exceptional Talent version of this page](../../exceptional-talent/letter-of-endorsement/index.md).
+See also: [letters from employers and organisations for this route](../letter-by-employer/index.md), and the [Exceptional Talent version of this page](../../exceptional-talent/letter-of-endorsement/index.md).
 
 > **Not legal advice.** Rules change often. Check the sources under [References](#references) before you apply.
 
@@ -38,6 +38,22 @@ Each letter must:
 - [ ] **Phone number and email**, plus the organisation's **logo and registered address**
 - [ ] The **author's CV**, or other proof of their credentials
 
+## Arts Council England's extra requirements
+
+ACE's own guidance ([summary](../../arts-council-england/index.md)) adds rules beyond GOV.UK. They apply to combined arts, dance, literature, music, theatre and visual arts:
+
+- **⚠️ ACE emails your letter writers to verify them.** "If no contact is received, your application will be refused." Warn your writers to expect the email, and to reply promptly.
+- **One letter must be from a UK cultural organisation**; the second from another organisation (UK or overseas); the third from an organisation **or an eminent individual**. **No two letters from the same organisation.**
+- **Not accepted from** Arts Council Northern Ireland, Creative Scotland or Arts Council Wales.
+- **Every letter** must include the author's **CV or biography**, a **personal email and direct phone number**, the **working relationship** with you, and **specific** details of:
+  - the **UK networks** you'd gain access to
+  - the **skills** you'd share, and how the sector and **UK audiences** would benefit
+  - where possible, **future UK engagements**
+- **Organisation letters** must be signed by a senior person **with authority** (for example the Chief Executive, Artistic Director, Principal or Chair). They must show the logo and registered address, say **when the organisation was established** and **how it's constituted** (with a **Companies House number** for UK organisations where possible), and link to its **website**.
+- **Not accepted:** general references or testimonials, handwritten letters, and more than 3 letters (any extras are ignored).
+- Letters **don't count** toward the 10 evidence pieces, and can be up to **3 pages**.
+- **Film, TV, animation, post-production and VFX:** Exceptional Promise **isn't available**. Apply as Talent, through Pact.
+
 ## Choosing the organisations and the third author
 
 | | Exceptional Promise |
@@ -52,7 +68,7 @@ Each letter must:
 
 - **Combined arts, dance, literature, music, theatre, visual arts (ACE):** use the standard rules above. Make sure the letters are about the **same discipline** you apply in.
 - **Film and television (Pact):** the letters must be about your film or TV role. Letters from **award recipients** describing your contribution to a prize are **separate** from the 3 letters, and Pact says the bar for "significant and direct" contribution is high.
-- **Fashion (British Fashion Council):** 2 letters from established organisations, and the third "from an established fashion organisation or a person". The letters must link your role to your **fashion design** skills.
+- **Fashion (British Fashion Council):** 2 letters from established organisations, and the third "from an established fashion organisation or a person". The letters must link your role to your **fashion design** skills. ⚠️ ACE's [February 2025 PDF guide](../../arts-council-england/guide-for-global-talent-applicants-february-2025/index.md) is stricter: **all 3** must be from **separate, well-established fashion organisations** that work with many international designers. **Promise doesn't need a UK letter**. A **Head of a fashion university course** can sign.
 - **Architecture (RIBA):** the letters must link your role to your **architecture** skills. 
 - **Design (DBA):** the letters must link your role to your **design** skills.
 
@@ -60,13 +76,15 @@ Each letter must:
 
 - **Be specific:** name the productions, exhibitions, publications, commissions and dates, including audience figures, reviews and prizes, and say what you personally did.
 - **Avoid overlap:** each letter should cover **different** work, so together they show a broad record.
-- **Match your evidence:** claims in a letter should be backed by your media, prize or appearance evidence. Where you're not named in that evidence, add an involvement letter (see the [employer letter page](../employer-letter/index.md)).
+- **Match your evidence:** claims in a letter should be backed by your media, prize or appearance evidence. Where you're not named in that evidence, add an involvement letter (see the [employer letter page](../letter-by-employer/index.md)).
 - **Make the UK part concrete:** name planned collaborations, venues, commissions or teaching, and explain why the UK.
 
 ## Checklist
 
 - [ ] 2 letters from **well-established organisations** you worked with in your discipline, **at least 1 UK-based**
-- [ ] A 3rd letter from an organisation or individual expert you worked with
+- [ ] A 3rd letter from an organisation or individual expert you worked with, and no two letters from the same organisation
+- [ ] Each letter has the author's personal email and direct phone number, and **each writer knows ACE will email them to verify**
+- [ ] Organisation letters give the founding date, how the organisation is constituted, a Companies House number (UK, where possible) and a website
 - [ ] Each written for this application and **signed by a senior member**
 - [ ] Each covers how you worked together, your achievements and potential, your benefit to and contribution to UK cultural life, and your future plans
 - [ ] Each typed, dated, **3 A4 pages or fewer**, with logo, registered address, phone number, email and the author's CV
@@ -74,7 +92,7 @@ Each letter must:
 
 ## Gaps
 
-- ACE's own applicant guide couldn't be read directly: its website refused automated access (HTTP 403) on 16 Dec 2026. Read it before you apply. Partner bodies may have their own advice.
+- **ACE's own guidance** is now summarised in [Arts Council England's guidance](../../arts-council-england/index.md), from the live page text supplied on 17 Dec 2026. The proof of appearances, film and TV, fashion and architecture rules come from ACE's February 2025 PDF guide. Pact, BFC, RIBA and DBA may have their own requirements.
 
 ## References
 
@@ -85,5 +103,5 @@ All sources were accessed on **16 Dec 2026**.
 | 1 | [Immigration Rules Appendix Global Talent](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-global-talent) | Home Office (GOV.UK) | 1 Dec 2020 (API) | 10 Dec 2026 (page); last content change 3 Aug 2026 (API) | 16 Dec 2026 | GTE 3.1–3.2, 3.4, 4.1–4.2, 4.4, 4A.1–4A.2, 4A.4 |
 | 2 | [Work in the UK as a leader in arts and culture (Global Talent visa)](https://www.gov.uk/global-talent-arts-culture) | Home Office / UKVI (GOV.UK) | 21 Aug 2020 | 21 Oct 2024 | 16 Dec 2026 | Letter requirements and examples for each discipline |
 | 3 | [Pact: Applying for Talent Visas](https://pact.co.uk/talent-visas.html) | Pact | not stated | not stated | 16 Dec 2026 | "Letters of endorsement"; verifying authors; 10-document limit excludes letters; contribution letters kept separate |
-| 4 | [Arts Council England: Global Talent](https://www.artscouncil.org.uk/global-talent) | Arts Council England | not stated | not stated | 16 Dec 2026 | Not accessible (HTTP 403) |
+| 4 | [Arts Council England: Global Talent Visa guidance](https://www.artscouncil.org.uk/global-talent-visa/global-talent-visa-guidance) | Arts Council England | not stated | Jul 2026 (reported) | 17 Dec 2026 | Live page text supplied by the user; see [summary](../../arts-council-england/index.md) |
 | 5 | [Global Talent: caseworker guidance](https://www.gov.uk/government/publications/global-talent-appendix-w-workers/global-talent-caseworker-guidance-accessible) | Home Office (GOV.UK) | 2 Mar 2020 | 14 Dec 2026 | 16 Dec 2026 | v20.0; ACE endorsement form |
